@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CL-1000",
+    "member_id": "M-1003",
+    "dependent_id": null,
+    "provider": "Bright Smiles Dental",
+    "date_of_service": "2025-08-04",
+    "items": [
+      {
+        "code": "D1110",
+        "description": "D1110",
+        "quantity": 1,
+        "amount": 68.76
+      }
+    ],
+    "allowed_amount": 68.76,
+    "paid_amount": 41.94,
+    "patient_responsibility": 26.82,
+    "status": "paid",
+    "eob_snippet": "Paid claim for D1110 allowed 68.76 paid 41.94 resp 26.82",
+    "eob_file": "CL-1000.json"
+  },
+  {
+    "id": "CL-1001",
+    "member_id": "M-1001",
+    "dependent_id": null,
+    "provider": "Bright Smiles Dental",
+    "date_of_service": "2025-10-26",
+    "items": [
+      {
+        "code": "D0150",
+        "description": "D0150",
+        "quantity": 1,
+        "amount": 459.02
+      }
+    ],
+    "allowed_amount": 459.02,
+    "paid_amount": 337.93,
+    "patient_responsibility": 121.09,
+    "status": "paid",
+    "eob_snippet": "Paid claim for D0150 allowed 459.02 paid 337.93 resp 121.09",
+    "eob_file": "CL-1001.json"
+  },
+  {
+    "id": "CL-1002",
+    "member_id": "M-1001",
+    "dependent_id": "D-2001",
+    "provider": "Family Dental Care",
+    "date_of_service": "2025-10-09",
+    "items": [
+      {
+        "code": "D2391",
+        "description": "D2391",
+        "quantity": 1,
+        "amount": 199.13
+      }
+    ],
+    "allowed_amount": 199.13,
+    "paid_amount": 151.33,
+    "patient_responsibility": 47.8,
+    "status": "pending",
+    "eob_snippet": "Pending claim for D2391 allowed 199.13 paid 151.33 resp 47.8",
+    "eob_file": "CL-1002.json"
+  },
+  {
+    "id": "CL-1003",
+    "member_id": "M-1002",
+    "dependent_id": "D-2003",
+    "provider": "Family Dental Care",
+    "date_of_service": "2025-10-18",
+    "items": [
+      {
+        "code": "D1206",
+        "description": "D1206",
+        "quantity": 1,
+        "amount": 654.36
+      }
+    ],
+    "allowed_amount": 654.36,
+    "paid_amount": 509.91,
+    "patient_responsibility": 144.45,
+    "status": "denied",
+    "eob_snippet": "Denied claim for D1206 allowed 654.36 paid 509.91 resp 144.45",
+    "eob_file": "CL-1003.json"
+  },
+  {
+    "id": "CL-1004",
+    "member_id": "M-1001",
+    "dependent_id": null,
+    "provider": "Family Dental Care",
+    "date_of_service": "2025-08-21",
+    "items": [
+      {
+        "code": "D4341",
+        "description": "D4341",
+        "quantity": 1,
+        "amount": 126.66
+      }
+    ],
+    "allowed_amount": 126.66,
+    "paid_amount": 82.58,
+    "patient_responsibility": 44.08,
+    "status": "denied",
+    "eob_snippet": "Denied claim for D4341 allowed 126.66 paid 82.58 resp 44.08",
+    "eob_file": "CL-1004.json"
+  },
+  {
+    "id": "CL-1005",
+    "member_id": "M-1002",
+    "dependent_id": null,
+    "provider": "Bright Smiles Dental",
+    "date_of_service": "2025-08-28",
+    "items": [
+      {
+        "code": "D1351",
+        "description": "D1351",
+        "quantity": 1,
+        "amount": 394.57
+      }
+    ],
+    "allowed_amount": 394.57,
+    "paid_amount": 216.99,
+    "patient_responsibility": 177.58,
+    "status": "denied",
+    "eob_snippet": "Denied claim for D1351 allowed 394.57 paid 216.99 resp 177.58",
+    "eob_file": "CL-1005.json"
+  },
+  {
+    "id": "CL-1006",
+    "member_id": "M-1002",
+    "dependent_id": null,
+    "provider": "Downtown Endodontics",
+    "date_of_service": "2025-10-29",
+    "items": [
+      {
+        "code": "D2392",
+        "description": "D2392",
+        "quantity": 1,
+        "amount": 714.09
+      }
+    ],
+    "allowed_amount": 714.09,
+    "paid_amount": 460.34,
+    "patient_responsibility": 253.75,
+    "status": "paid",
+    "eob_snippet": "Paid claim for D2392 allowed 714.09 paid 460.34 resp 253.75",
+    "eob_file": "CL-1006.json"
+  },
+  {
+    "id": "CL-1007",
+    "member_id": "M-1001",
+    "dependent_id": null,
+    "provider": "Bright Smiles Dental",
+    "date_of_service": "2025-09-19",
+    "items": [
+      {
+        "code": "D1206",
+        "description": "D1206",
+        "quantity": 1,
+        "amount": 267.04
+      }
+    ],
+    "allowed_amount": 267.04,
+    "paid_amount": 142.04,
+    "patient_responsibility": 125.0,
+    "status": "paid",
+    "eob_snippet": "Paid claim for D1206 allowed 267.04 paid 142.04 resp 125.0",
+    "eob_file": "CL-1007.json"
+  },
+  {
+    "id": "CL-1008",
+    "member_id": "M-1002",
+    "dependent_id": "D-2003",
+    "provider": "Downtown Endodontics",
+    "date_of_service": "2025-07-10",
+    "items": [
+      {
+        "code": "D1120",
+        "description": "D1120",
+        "quantity": 1,
+        "amount": 327.64
+      }
+    ],
+    "allowed_amount": 327.64,
+    "paid_amount": 191.28,
+    "patient_responsibility": 136.36,
+    "status": "denied",
+    "eob_snippet": "Denied claim for D1120 allowed 327.64 paid 191.28 resp 136.36",
+    "eob_file": "CL-1008.json"
+  },
+  {
+    "id": "CL-1009",
+    "member_id": "M-1003",
+    "dependent_id": null,
+    "provider": "Downtown Endodontics",
+    "date_of_service": "2025-10-06",
+    "items": [
+      {
+        "code": "D2393",
+        "description": "D2393",
+        "quantity": 1,
+        "amount": 103.55
+      }
+    ],
+    "allowed_amount": 103.55,
+    "paid_amount": 78.08,
+    "patient_responsibility": 25.47,
+    "status": "pending",
+    "eob_snippet": "Pending claim for D2393 allowed 103.55 paid 78.08 resp 25.47",
+    "eob_file": "CL-1009.json"
+  }
+]

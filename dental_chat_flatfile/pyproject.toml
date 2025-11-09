@@ -1,0 +1,18 @@
+[project]
+name = "dental_chat_flatfile"
+version = "0.1.0"
+description = "Dental insurance chatbot MVP using flat-file JSON and local LLM"
+requires-python = ">=3.11"
+
+[project.dependencies]
+fastapi = "^0.95.0"
+uvicorn = {extras=["standard"],version="^0.22.0"}
+httpx = "^0.24.0"
+pydantic = "^1.10.7"
+python-dotenv = "^1.0.0"
+portalocker = "^2.8.0"
+pytest = {version = "^7.0", optional = true}
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "D-2001",
+    "member_id": "M-1001",
+    "name": "Tim Child",
+    "relationship": "child",
+    "dob": "2015-01-05"
+  },
+  {
+    "id": "D-2002",
+    "member_id": "M-1001",
+    "name": "Tia Child",
+    "relationship": "child",
+    "dob": "2017-04-18"
+  },
+  {
+    "id": "D-2003",
+    "member_id": "M-1002",
+    "name": "Sam Spouse",
+    "relationship": "spouse",
+    "dob": "1980-09-09"
+  }
+]

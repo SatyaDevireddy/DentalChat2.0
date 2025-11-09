@@ -1,0 +1,92 @@
+[
+  {
+    "code": "D0120",
+    "short_description": "Periodic oral eval",
+    "long_description": "Periodic oral eval long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D1110",
+    "short_description": "Prophylaxis adult",
+    "long_description": "Prophylaxis adult long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D1120",
+    "short_description": "Prophylaxis child",
+    "long_description": "Prophylaxis child long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D2750",
+    "short_description": "Crown porcelain fused",
+    "long_description": "Crown porcelain fused long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D3330",
+    "short_description": "Endodontic molar",
+    "long_description": "Endodontic molar long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D4341",
+    "short_description": "Perio scaling root planing",
+    "long_description": "Perio scaling root planing long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D4381",
+    "short_description": "Localized delivery antimicrobial",
+    "long_description": "Localized delivery antimicrobial long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D2740",
+    "short_description": "Crown porcelain ceramic",
+    "long_description": "Crown porcelain ceramic long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D2391",
+    "short_description": "Resin posterior 1 surface",
+    "long_description": "Resin posterior 1 surface long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D2392",
+    "short_description": "Resin posterior 2 surface",
+    "long_description": "Resin posterior 2 surface long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D2393",
+    "short_description": "Resin posterior 3 surface",
+    "long_description": "Resin posterior 3 surface long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D1351",
+    "short_description": "Sealant per tooth",
+    "long_description": "Sealant per tooth long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D1206",
+    "short_description": "Topical fluoride varnish",
+    "long_description": "Topical fluoride varnish long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D8080",
+    "short_description": "Comprehensive ortho treatment",
+    "long_description": "Comprehensive ortho treatment long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  },
+  {
+    "code": "D0150",
+    "short_description": "Comprehensive oral eval",
+    "long_description": "Comprehensive oral eval long description.",
+    "typical_coverage_notes": "Typical coverage varies by plan."
+  }
+]

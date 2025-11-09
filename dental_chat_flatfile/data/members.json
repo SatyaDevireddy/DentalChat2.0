@@ -1,0 +1,17 @@
+[
+  {
+    "id": "M-1001",
+    "name": "Alice Primary",
+    "dob": "1985-03-12"
+  },
+  {
+    "id": "M-1002",
+    "name": "Bob Holder",
+    "dob": "1978-07-01"
+  },
+  {
+    "id": "M-1003",
+    "name": "Carol Subscriber",
+    "dob": "1990-11-22"
+  }
+]

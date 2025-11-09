@@ -1,0 +1,38 @@
+[
+  {
+    "id": "COV-1",
+    "plan_name": "Standard Dental",
+    "member_id": null,
+    "rules": [
+      {
+        "effective_date": "2025-04-21",
+        "limits": {
+          "D0120": "2 per year"
+        },
+        "waiting_periods": 0,
+        "age_limits": {
+          "D1120": "<=14"
+        },
+        "annual_max": 1500.0
+      }
+    ]
+  },
+  {
+    "id": "COV-2",
+    "plan_name": "Enhanced Dental",
+    "member_id": "M-1002",
+    "rules": [
+      {
+        "effective_date": "2025-04-21",
+        "limits": {
+          "D0120": "2 per year"
+        },
+        "waiting_periods": 0,
+        "age_limits": {
+          "D1120": "<=14"
+        },
+        "annual_max": 1500.0
+      }
+    ]
+  }
+]
